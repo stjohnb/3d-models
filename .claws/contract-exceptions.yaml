@@ -1,0 +1,10 @@
+exceptions:
+  - contract: observability
+    rule: alert-reference-missing
+    keys:
+      - 3d-models
+    reason: >-
+      RumLcpP75High and RumJsErrorRateHigh in fleet-infra
+      apps/prod-observability/prometheus-rules.yaml set claws_service with
+      label_replace from the rum_app series label, so the value 3d-models
+      exists only at alert time and in no rule file.
