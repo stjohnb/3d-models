@@ -1,0 +1,11 @@
+{
+  "parameters": [
+    {"name": "plate_l", "label": "Toaster top plate length (mm)", "type": "number", "min": 340, "max": 370, "step": 0.5, "default": 352},
+    {"name": "plate_w", "label": "Toaster top plate width (mm)", "type": "number", "min": 110, "max": 125, "step": 0.5, "default": 119},
+    {"name": "corner_r", "label": "Inner corner radius (mm)", "type": "number", "min": 8, "max": 20, "step": 1, "default": 14},
+    {"name": "clearance", "label": "Clearance per side (mm)", "type": "number", "min": 1.5, "max": 4, "step": 0.5, "default": 2.5},
+    {"name": "headroom", "label": "Space above the black plate, for the chrome surround (mm)", "type": "number", "min": 5, "max": 12, "step": 0.5, "default": 8},
+    {"name": "skirt_drop", "label": "Skirt reach below the plate top (mm)", "type": "number", "min": 5, "max": 20, "step": 0.5, "default": 10},
+    {"name": "tab_slot_w", "label": "Cable-end tab slot width (mm)", "type": "number", "min": 30, "max": 70, "step": 1, "default": 44}
+  ]
+}

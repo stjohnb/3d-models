@@ -1,0 +1,20 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "nix": {
+    "enabled": true
+  },
+  "packageRules": [
+    {
+      "matchManagers": ["nix"],
+      "prBodyNotes": [
+        "OpenSCAD and the mesa it loads are pinned by the `nixpkgs-openscad` input in `flake.nix` and do not move with this PR. To bump OpenSCAD, change that rev in its own PR, re-lock, update `.openscad-version`, and expect a full re-render (heavy renders may defer to `render-heavy.yml`)."
+      ]
+    },
+    {
+      "description": "OpenSCAD's nixpkgs pin moves only in a deliberate PR",
+      "matchManagers": ["nix"],
+      "matchDepNames": ["nixpkgs-openscad"],
+      "enabled": false
+    }
+  ]
+}

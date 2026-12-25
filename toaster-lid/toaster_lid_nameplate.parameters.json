@@ -1,0 +1,6 @@
+{
+  "parameters": [
+    {"name": "plate_w", "label": "Toaster top plate width (mm)", "type": "number", "min": 110, "max": 125, "step": 0.5, "default": 119},
+    {"name": "clearance", "label": "Clearance per side (mm)", "type": "number", "min": 1.5, "max": 4, "step": 0.5, "default": 2.5}
+  ]
+}
