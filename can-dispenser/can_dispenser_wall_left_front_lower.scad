@@ -1,0 +1,6 @@
+// Can dispenser - left wall, front lower panel, laid flat for printing
+// Render this file to generate can_dispenser_wall_left_front_lower.stl
+
+include <_can_dispenser.scad>
+
+print_panel(-1, 0, 0);

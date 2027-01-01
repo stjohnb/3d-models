@@ -1,0 +1,26 @@
+{
+  "description": "Drop-on lid for the top of a long-slot toaster kept for gluten-free bread, so crumbs from the rest of the kitchen cannot fall into the slots while it is not in use. It covers a black top plate of about 352 x 119 mm, rests on the chrome slot surround, and its 10 mm skirt has an open slot at each end for the toast lever and the cable-end tab, so the top stays closed. A separate full-width nameplate with two lines of raised capitals, \"GLUTEN-FREE ONLY.\" above the smaller \"VIOLATORS WILL BE TOASTED.\", is glued on the top across the seam and is the main tie between the halves. It prints as two halves that fit a 256 mm bed and are located by a loose tongue-and-notch joint. toaster_lid_half_a, toaster_lid_half_b and toaster_lid_nameplate are the printable parts; toaster_lid_assembly is a viewing aid. Every fit is generous because the dimensions come from tape photos and the lid is printed without a test fit.",
+  "hero": "toaster_lid_assembly.stl",
+  "tags": [
+    "kitchen",
+    "cover",
+    "toaster"
+  ],
+  "version": "0.1.0",
+  "difficulty": "beginner",
+  "mating_pairs": [
+    [
+      "toaster_lid_half_a.stl",
+      "toaster_lid_half_b.stl"
+    ]
+  ],
+  "printing_notes": [
+    "Take the lid off before toasting and put it back only when the toaster is cold.",
+    "Print in PETG or ASA rather than PLA, which softens on a warm toaster.",
+    "Print each half as exported, top face on the bed, with no supports. Half A, the larger, is about 206 x 129 mm. Print the 240 x 125 mm nameplate backing down, letters up, with no supports; a brim helps keep a plate this large flat.",
+    "Glue with two-part epoxy (a 30-minute or slower set), not CA: it fills the 0.8 mm gaps and gives working time on the large faces. Lightly sand the mating faces first.",
+    "Glue the halves with their top faces down on a flat surface, tongues in the notches and butt faces together. Weight them flat and let the epoxy cure.",
+    "Then glue the nameplate on the lid's top face, centred lengthwise on the seam with about 2 mm showing along each long edge, reading lever end to the right. It is the main tie between the halves: spread epoxy over the whole backing, weight it flat on a board and leave it to cure fully.",
+    "The fit is deliberately loose (2.5 mm per side, 8 mm headroom, 44 mm end slots, 0.8 mm joint gaps) because it was sized from photos and cannot be test-fitted. If a lid parameter is changed, change it on both halves and the nameplate."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "parameters": [
+    {"name": "tin_d", "label": "Tin diameter across the rims (mm)", "type": "number", "min": 66, "max": 75, "step": 0.5, "default": 75},
+    {"name": "levels", "label": "Levels of tins", "type": "number", "min": 3, "max": 4, "step": 1, "default": 4},
+    {"name": "shelf_h", "label": "Shelf opening height (mm)", "type": "number", "min": 337, "max": 360, "step": 1, "default": 337},
+    {"name": "ramp_deg", "label": "Slope towards the front (degrees)", "type": "number", "min": 1.5, "max": 2, "step": 0.1, "default": 2},
+    {"name": "stop_h", "label": "Front bump height (mm)", "type": "number", "min": 2, "max": 4, "step": 0.5, "default": 3}
+  ]
+}

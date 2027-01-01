@@ -1,0 +1,39 @@
+{
+  "description": "Gravity-feed dispenser rack for tinned food, sized for a shelf opening 337 mm high and 490 mm deep. One column holds 24 standard UK 400 g tins (75 mm across the rims, 110 mm long) on four sloping levels, six tins deep. Tins lie on their sides, bridge between ledges on two open-frame side walls and are loaded and taken from the front over a low bump, last in first out. Each side wall prints flat as four bed-sized panels joined inside the wall's own 7 mm thickness by bolts and bow-tie keys; flat straps and ties hold the two walls apart. Columns stand side by side. can_dispenser_assembly is a preview with tins in place, not a printable part. Concept inspired by the MakerWorld Canned Food Dispenser by Ralph & Panda (https://makerworld.com/en/models/2569780-canned-food-dispenser); the geometry is original.",
+  "tags": [
+    "kitchen",
+    "storage",
+    "organizer"
+  ],
+  "version": "0.1.0",
+  "difficulty": "intermediate",
+  "hero": "can_dispenser_assembly.stl",
+  "hardware": [
+    {
+      "item": "M3 x 16 socket head screw",
+      "quantity": 8,
+      "notes": "Per column: through the posts of the vertical seams"
+    },
+    {
+      "item": "M3 x 16 countersunk screw",
+      "quantity": 20,
+      "notes": "Per column: ties, heads flush with the outside of the walls"
+    },
+    {
+      "item": "M3 x 6 countersunk screw",
+      "quantity": 8,
+      "notes": "Per column: straps, heads flush with the inside of the walls"
+    },
+    {
+      "item": "M3 hex nut",
+      "quantity": 36,
+      "notes": "Per column"
+    }
+  ],
+  "printing_notes": [
+    "Per column print each of the eight wall panels once, 8 bow-tie keys (and a few spares), 4 straps and 5 back ties. Everything prints as exported without supports; the wall panels lie flat with the ledges up and bridge about 13 mm over the pockets in their outer faces.",
+    "Join each wall flat on a table, outer face up: bolt the two lower panels together, then the two upper ones, slide the upper pair onto the ridge of the lower pair and press in the keys. Put a drop of superglue on each key once the wall is flat. Fit the straps and ties last.",
+    "Measure your tins across the rims first and set tin_d and tin_l to the largest you stock. 75.3 mm is the largest that works at four levels in a 337 mm opening; with 75 mm tins there is about 3.5 mm between a tin and the ledge above. For bigger tins print with levels = 3. Use the same values on every part.",
+    "Print the two lower front wall panels and two straps first, stand them up with three tins on each level and check that tins roll to the front, stop at the 3 mm bump and roll out over it. If a tin escapes raise stop_h to 4; if it is hard to roll out lower it to 2."
+  ]
+}

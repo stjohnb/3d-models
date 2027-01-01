@@ -1,0 +1,8 @@
+{
+  "parameters": [
+    {"name": "well_clear", "label": "Gap around each tile (mm)", "type": "number", "min": 0.5, "max": 1, "step": 0.05, "default": 0.75},
+    {"name": "wall_t", "label": "Outer wall thickness (mm)", "type": "number", "min": 4, "max": 7, "step": 0.5, "default": 6},
+    {"name": "tile_tall_h", "label": "Tall triangle, base to apex (mm)", "type": "number", "min": 140, "max": 153, "step": 0.5, "default": 145},
+    {"name": "tile_tall_apex", "label": "Tall triangle apex position (0 = right triangle, 0.5 = isosceles)", "type": "number", "min": 0, "max": 0.5, "step": 0.05, "default": 0.5}
+  ]
+}

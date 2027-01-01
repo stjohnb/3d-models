@@ -1,0 +1,15 @@
+{
+  "description": "Open-top storage tray for a set of magnetic building tiles, sized for a 256 mm print bed and printed in one piece. Tiles lie flat in stacks, each in a well shaped to its tile: four square wells, one rectangle, one equilateral triangle, one right isosceles triangle and one tall triangle. The walls are built in tile-sized units, two units high at the back and one at the front; the side walls are one unit high over the front row and two behind it, with the exposed corner of the step rounded. Each unit is a window opening that holds one of the set's loose window inserts by friction, 19 in all. magnetic_tile_window_test is a single wall unit for tuning that fit before printing the tray, and magnetic_tile_well_test is a thin floorless slice of the tray for trying every tile in its well.",
+  "tags": ["storage", "organizer", "toys"],
+  "version": "0.1.0",
+  "difficulty": "intermediate",
+  "complex_interior": true,
+  "hero": "magnetic_tile_tray.stl",
+  "printing_notes": [
+    "Print magnetic_tile_well_test first, flat as exported, and drop one of each tile into its well, especially the tall triangle, whose size and shape are photo estimates. If you change well_clear, wall_t, tile_tall_h or tile_tall_apex to get a fit, set the same value on the tray. A tile that is tight only at the very bottom edge of the slice can be first-layer flare, which the tray's wells do not have.",
+    "Print magnetic_tile_window_test before the tray too, upright as exported, and try an insert in it. Raise window_fit if it is too tight, lower it if the insert falls out, then set the same value on the tray.",
+    "Print the tray as exported, floor on the bed, with no supports. It is about 246 x 246 x 152 mm, close to the full bed, so clean the plate well and consider a brim.",
+    "Each window is a plain square whose top is a flat bridge of about 50 mm, printed without supports. The insert rests on the sill, but a sagging bridge can touch its top edge, so check the sag on the window test piece.",
+    "Both stacks of equilateral triangles share the one triangle well. The walls around the three back-row wells are two units high and the other dividers one; taller stacks elsewhere stay together by their own magnets."
+  ]
+}

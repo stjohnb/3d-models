@@ -1,0 +1,5 @@
+{
+  "parameters": [
+    {"name": "tin_l", "label": "Tin length (mm)", "type": "number", "min": 100, "max": 120, "step": 1, "default": 110}
+  ]
+}
